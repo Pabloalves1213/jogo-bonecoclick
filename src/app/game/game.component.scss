@@ -1,0 +1,170 @@
+/* TELA PRINCIPAL */
+.game {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(180deg, #041426, #062a4f);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+
+/* TÍTULO */
+.title {
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+/* INPUT DO JOGADOR */
+.player-input {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* ÁREA DO JOGO */
+.game-area {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    margin-top: 40px;
+}
+
+/* BARRA */
+.barra{
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 320px;
+    height: 8px;
+    background: #ffffff;
+    border-radius: 4px;
+}
+
+/* BONECO (ponto de rotação = mãos) */
+.boneco {
+    position: absolute;
+    top: 48px;
+    left: 50%;
+    transform-origin: top center;
+    transition: transform 0.05s linear;
+}
+
+/* BRAÇOS */
+.arms {
+    display: flex;
+    justify-content: space-between;
+    width: 80px;
+    margin: 0 auto;
+}
+
+.arm {
+    width: 14px;
+    height: 35px;
+    background: #ffcc99;
+    border-radius: 10px;
+}
+
+.arm.left {
+    transform: rotate(-20deg);
+}
+
+.arm.right {
+    transform: rotate(20deg);
+}
+
+/* CABEÇA */
+.cabeca {
+    width: 40px;
+    height: 40px;
+    position: relative;
+    background: #ffcc99;
+    border-radius: 50%;
+    margin: 6px auto 0;
+}
+
+/* OLHOS */
+.olhos {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.olho {
+    width: 6px;
+    height: 6px;
+    background: #000;
+    border-radius: 50%;
+}
+
+
+/* CORPO */
+.body {
+    width: 26px;
+    height: 60px;
+    background: #d8f438;
+    margin: 4px auto;
+    border-radius: 12px;
+}
+
+/* PERNAS */
+.legs {
+    display: flex;
+    justify-content: space-between;
+    width: 40px;
+    margin: 0 auto;
+}
+
+.leg {
+    width: 12px;
+    height: 45px;
+    background: #333333;
+    border-radius: 10px;
+}
+
+/* PAINEL */
+.panel {
+    margin-top: 30px;
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+}
+
+/* GAME OVER */
+.game-over {
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 16px 28px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.game-over h3 {
+    margin-bottom: 10px;
+    color: #ff4d4d;
+}
+
+.game-over button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #ffcc00;
+    font-weight: bold;
+}
+
+/* placa */
+.last-score {
+    margin-top: 14px;
+    font-size: 25px;
+    opacity: 0.85;
+}

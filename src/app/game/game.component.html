@@ -1,0 +1,59 @@
+<div class="game">
+
+  <h2 class="title">🎮 Jogo do Boneco Batatinha</h2>
+
+  <input class="player-input" type="text" placeholder="Nome do jogador" [(ngModel)]="playerName"
+    [disabled]="rotating" />
+
+  <div class="game-area">
+
+    <!-- Barra -->
+    <div class="barra"></div>
+
+    <!-- Boneco -->
+    <div class="boneco" [ngStyle]="{
+        transform: 'translateX(-50%) rotate(' + angle + 'deg)'
+      }">
+      <!-- Braços segurando a barra -->
+      <div class="arms">
+        <div class="arm left"></div>
+        <div class="arm right"></div>
+      </div>
+
+      <div class="cabeca">
+        <div class="olhos">
+          <span class="olho"></span>
+          <span class="olho"></span>
+        </div>
+      </div>
+      
+      <!-- Corpo -->
+      <div class="body"></div>
+
+      <!-- Pernas -->
+      <div class="legs">
+        <div class="leg"></div>
+        <div class="leg"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Painel -->
+  <div class="panel">
+    <span>🎯 Pontos: {{ score }}</span>
+    <span>⚡ Velocidade: {{ speed }}</span>
+  </div>
+
+  <!-- Game Over -->
+  <div *ngIf="gameOver" class="game-over">
+    <h3>💀 GAME OVER</h3>
+    <button (click)="restartGame()">Tentar novamente</button>
+  </div>
+
+  <!-- Último jogador -->
+  <div class="last-score" *ngIf="lastPlayer">
+    Último jogador: <strong>{{ lastPlayer }}</strong> — {{ lastScore }} pts
+  </div>
+
+</div>

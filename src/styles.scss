@@ -1,1 +1,71 @@
-/* You can add global styles to this file, and also import other style files */
+.container {
+  width: 420px;
+  margin: auto;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.scoreboard {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.game {
+  position: relative;
+  height: 260px;
+  background: #0a2a44;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.bar {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  width: 200px;
+  height: 8px;
+  background: #ccc;
+  transform: translateX(-50%);
+}
+
+.player {
+  position: absolute;
+  left: 50%;
+  width: 30px;
+  height: 60px;
+  background: #ffcc00;
+  border-radius: 10px;
+  transform-origin: top center;
+  transition: top 0.4s;
+}
+
+.controls {
+  margin-bottom: 10px;
+
+  input {
+    padding: 6px;
+    width: 60%;
+    margin-right: 5px;
+  }
+
+  button {
+    padding: 6px 10px;
+    cursor: pointer;
+  }
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+li {
+  border-bottom: 1px solid #24445f;
+  padding: 4px 0;
+}
