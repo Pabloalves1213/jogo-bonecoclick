@@ -1,5 +1,4 @@
 <div class="game">
-
   <h2 class="title">🎮 Jogo do Boneco Batatinha</h2>
 
   <input class="player-input" type="text" placeholder="Nome do jogador" [(ngModel)]="playerName"
@@ -26,9 +25,9 @@
           <span class="olho"></span>
         </div>
       </div>
-      
+
       <!-- Corpo -->
-      <div class="body"></div>
+      <div class="corpo"></div>
 
       <!-- Pernas -->
       <div class="legs">
@@ -47,8 +46,8 @@
 
   <!-- Game Over -->
   <div *ngIf="gameOver" class="game-over">
-    <h3>💀 GAME OVER</h3>
-    <button (click)="restartGame()">Tentar novamente</button>
+    <h3>💀 Fim de jogo </h3>
+    <button (click)="restartGame()">Tentar novamente??</button>
   </div>
 
   <!-- Último jogador -->
@@ -56,4 +55,10 @@
     Último jogador: <strong>{{ lastPlayer }}</strong> — {{ lastScore }} pts
   </div>
 
+
+  <div class="regra">
+    <h1>Regras</h1>
+    <p>A regra é clara aperte a tecla espaço(space) sem parar!!</p>
+    <p>Acomule ponto a cada click.</p>
+  </div>
 </div>

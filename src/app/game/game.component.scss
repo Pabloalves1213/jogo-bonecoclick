@@ -19,9 +19,9 @@
 
 /* INPUT DO JOGADOR */
 .player-input {
-    margin-top: 10px;
+    margin-top: 40px;
     padding: 8px 12px;
-    border-radius: 6px;
+    border-radius: 20px;
     border: none;
     outline: none;
     font-size: 14px;
@@ -42,8 +42,8 @@
     left: 50%;
     transform: translateX(-50%);
     width: 320px;
-    height: 8px;
-    background: #ffffff;
+    height: 10px;
+    background: #828282;
     border-radius: 4px;
 }
 
@@ -108,7 +108,7 @@
 
 
 /* CORPO */
-.body {
+.corpo{
     width: 26px;
     height: 60px;
     background: #d8f438;
@@ -136,7 +136,7 @@
     margin-top: 30px;
     display: flex;
     gap: 30px;
-    font-size: 16px;
+    font-size: 30px;
 }
 
 /* GAME OVER */
@@ -167,4 +167,19 @@
     margin-top: 14px;
     font-size: 25px;
     opacity: 0.85;
+    
+}
+
+.regra{
+  position: fixed;
+  left: 200px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 400px;
+  padding: 20px;
+  background: linear-gradient(180deg, #ffffff);
+  border-radius: 12px;
+  color: #000000;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 8px 25px rgba(10, 10, 10, 10);
 }

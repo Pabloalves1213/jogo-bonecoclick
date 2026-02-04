@@ -9,7 +9,7 @@ export class GameComponent implements OnInit {
 
   // === CONTROLE DO BONECO ===
   angle: number = 0;
-  speed: number = 2;
+  speed: number = 0;
   rotating: boolean = false;
 
   // === PONTUAÇÃO ===
@@ -61,7 +61,7 @@ export class GameComponent implements OnInit {
       if (this.rotating && Date.now() - this.lastClickTime > 1000) {
         this.endGame();
       }
-    }, 16); // ~60fps
+    }, 16); 
   }
 
   endGame() {
